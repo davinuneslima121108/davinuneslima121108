@@ -6,7 +6,7 @@ oportunidade júnior — remota, híbrida ou presencial em Porto Alegre e regiã
 
 ## O que eu sei hoje
 - HTML, CSS e JavaScript (básico/intermediário)
-- Python básico para automação
+- Python básico — curso introdutório de automação, ainda sem projeto próprio
 - Git e GitHub (básico)
 - Em evolução para full stack: estudando backend e banco de dados
 
