@@ -1,16 +1,21 @@
-## Hi there 👋
+# Olá, eu sou o Davi Nunes Lima 👋
 
-<!--
-**davinuneslima121108/davinuneslima121108** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor front-end em formação, em transição da área de logística
+para a tecnologia. Moro em Cachoeirinha/RS e busco minha primeira
+oportunidade júnior — remota, híbrida ou presencial em Porto Alegre e região.
 
-Here are some ideas to get you started:
+## O que eu sei hoje
+- HTML, CSS e JavaScript (básico/intermediário)
+- Python básico para automação
+- Git e GitHub (básico)
+- Em evolução para full stack: estudando backend e banco de dados
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos em destaque
+- **Jogo da Memória** — jogo com tema do Internacional feito com
+  HTML5, CSS3 e JavaScript.
+- **Criador de Sites** — projeto em HTML, CSS e JavaScript.
+
+## Diferencial
+Trabalhei com produção e logística na New Kar Sul (2024–2026), então
+conheço na prática operação, estoque e rotina de empresa — algo que
+levo para os sistemas que quero construir.
